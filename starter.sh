@@ -2,10 +2,10 @@
 set -e
 
 # ---- edit these 4 lines ----
-GH_USER="YOUR_GITHUB_USERNAME"
+GH_USER="saiprasanth-git"
 GIT_NAME="Prasanth"
-GIT_EMAIL="your-github-email@example.com"
-SSH_PUBKEY="PASTE_YOUR_MAC_PUBLIC_KEY_HERE"
+GIT_EMAIL="prasanthgrandhisiri@gmail.com"
+SSH_PUBKEY="ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFFSD662sOLqzHrDic3wQ3xf5+SE13llYNPl8hj4xFWq prasanthgrandhisiri@email.com"
 # ----------------------------
 
 export UV_LINK_MODE=copy
