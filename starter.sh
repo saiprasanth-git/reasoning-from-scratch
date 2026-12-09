@@ -40,20 +40,3 @@ uv sync
 uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
 
 
-Use it on each new pod
-Open the pod's web terminal.
-
-Run curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/setup.sh | bash, or paste the script into the terminal.
-
-Read the last line. It should show True and the GPU name.
-
-On your Mac, update ~/.ssh/config with the new IP and port from the pod's Connect tab, then connect with VS Code.
-
-Notes
-Fork the repo first, or the clone line fails. The script assumes your fork has the same name.
-
-Don't put a GitHub token in the script. Enter it when you push, or use the web terminal's paste.
-
-Your public key is safe to store in the script. It's the private key that must stay on your Mac.
-
-You can also put the script in a RunPod template's start command so it runs when the pod starts. Test it by hand first.
